@@ -1,0 +1,31 @@
+﻿# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Generated models and outputs
+models/*
+reports/figures/*
+*.joblib
+*.pkl
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
