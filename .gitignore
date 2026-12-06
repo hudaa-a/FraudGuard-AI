@@ -20,6 +20,7 @@ data/processed/*
 
 # Generated models and outputs
 models/*
+!models/.gitkeep
 reports/figures/*
 *.joblib
 *.pkl
